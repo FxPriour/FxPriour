@@ -59,6 +59,15 @@ Vocabulary exercises for logistics apprentices: matching, gap-fill, true/false a
 Self-correcting exercises built from a written test's most common errors: modals, wh-clauses, prepositions, articles, false friends, short translation.  
 *Exercices autocorrigés construits à partir des erreurs les plus fréquentes d'un devoir surveillé : modaux, propositions en wh-, prépositions, articles, faux amis, mini-thème.*
 
+### [Grammar Activities](https://github.com/FxPriour/grammar-activities) · [→ Open hub](https://fxpriour.github.io/grammar-activities/)
+
+Self-correcting English grammar lessons for French-speaking learners (A2–B1): each lesson point is followed straight away by its exercises, with instant feedback.  
+*Leçons de grammaire anglaise autocorrigées pour apprenants francophones (A2–B1) : chaque point de leçon est suivi immédiatement de ses exercices, avec correction instantanée.*
+
+| | Activity · Activité | Level |
+|---|---|---|
+| 🏷️ | [Possessives – *my, mine, whose…* · Les possessifs](https://fxpriour.github.io/grammar-activities/possessifs.html) | A2–B1 |
+
 ---
 
 ## ♟️ Chess projects · Projets échecs
@@ -69,6 +78,11 @@ A live broadcast tool built with the Lichess API, Stockfish.js, chess.js and che
 The engine tells you who's winning. The dashboard tells you how *hard* it is to be human in that position.  
 *Un outil de diffusion en direct construit avec l'API Lichess, Stockfish.js, chess.js et chessboard.js.  
 Le moteur vous dit qui gagne. Le tableau de bord vous dit à quel point la position est difficile à jouer pour un humain.*
+
+### [Chess Contains Multitudes](https://chessmultitudes.substack.com)
+
+My Substack newsletter on chess culture.  
+*Ma newsletter Substack sur la culture échiquéenne.*
 
 ---
 
