@@ -68,6 +68,16 @@ Self-correcting English grammar lessons for French-speaking learners (A2–B1): 
 |---|---|---|
 | 🏷️ | [Possessives – *my, mine, whose…* · Les possessifs](https://fxpriour.github.io/grammar-activities/possessifs.html) | A2–B1 |
 
+### [Puzzling Phrasal Verbs](https://github.com/FxPriour/phrasal-verbs) · [→ Open hub](https://fxpriour.github.io/phrasal-verbs/)
+
+The most frequent phrasal verbs, one verb at a time (B1–B2): explanations in French, translated examples, self-correcting exercises and a printable PDF for each lesson.  
+*Les phrasal verbs les plus fréquents, un verbe à la fois (B1–B2) : explications en français, exemples traduits, exercices autocorrigés et fiche PDF pour chaque leçon.*
+
+| | Activity · Activité | Level |
+|---|---|---|
+| 🧭 | [Lesson 0 – How phrasal verbs work · Mode d'emploi](https://fxpriour.github.io/phrasal-verbs/00-intro.html) | B1–B2 |
+| 🔑 | [Lesson 1 – 19 phrasal verbs with *get*](https://fxpriour.github.io/phrasal-verbs/01-get.html) | B1–B2 |
+
 ---
 
 ## ♟️ Chess projects · Projets échecs
