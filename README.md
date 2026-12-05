@@ -7,7 +7,7 @@
 
 ## EN
 
-I teach English at French universities and professional training organisations – Business English, ESP (finance, logistics, IT, healthcare), and general EFL. I've been at it since 2013, with a previous life as a Research Associate at INSEAD Fontainebleau, where English was simply the air we breathed.
+I teach English at French universities – including engineering students at the CNAM – and in professional training organisations: Business English, ESP (finance, logistics, IT, healthcare, engineering), and general EFL. I also give one-to-one lessons to secondary-school and *classes prépas* students. I've been at it since 2013, with a previous life as a Research Associate at INSEAD Fontainebleau, where English was simply the air we breathed.
 
 I also translate chess books – over 40 of them – and write about chess at [Chess Contains Multitudes](https://chessmultitudes.substack.com), a newsletter where I try to make the world's most overthought game even more overthought, but funnier.
 
@@ -17,7 +17,7 @@ This GitHub is where I put things I've built, mostly because they didn't exist a
 
 ## FR
 
-J'enseigne l'anglais dans des universités françaises et des organismes de formation professionnelle – Business English, anglais de spécialité (finance, logistique, informatique, santé), et anglais général. Je fais ça depuis 2013, avec une vie antérieure de Research Associate à l'INSEAD Fontainebleau, où l'anglais était tout simplement l'air qu'on respirait.
+J'enseigne l'anglais dans des universités françaises – notamment à des élèves ingénieurs du CNAM – et dans des organismes de formation professionnelle : Business English, anglais de spécialité (finance, logistique, informatique, santé, ingénierie), et anglais général. Je donne aussi des cours particuliers à des lycéens et à des élèves de classes préparatoires. Je fais ça depuis 2013, avec une vie antérieure de Research Associate à l'INSEAD Fontainebleau, où l'anglais était tout simplement l'air qu'on respirait.
 
 Je traduis aussi des livres d'échecs – plus de 40 à ce jour – et j'écris sur les échecs dans [Chess Contains Multitudes](https://chessmultitudes.substack.com), une newsletter où j'essaie de rendre le jeu le plus sur-analysé du monde encore plus sur-analysé, mais en plus drôle.
 
